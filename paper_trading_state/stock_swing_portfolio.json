@@ -22,7 +22,7 @@
       "stop_price": 64.7748320532198,
       "target_price": 74.36033589356042,
       "allocated_capital": 1000.0,
-      "days_held": 16
+      "days_held": 17
     },
     {
       "symbol": "CZR",
@@ -31,7 +31,7 @@
       "stop_price": 28.808600991771257,
       "target_price": 29.922798016457484,
       "allocated_capital": 1000.0,
-      "days_held": 16
+      "days_held": 17
     },
     {
       "symbol": "T",
@@ -40,7 +40,7 @@
       "stop_price": 21.280865950156986,
       "target_price": 23.97826809968603,
       "allocated_capital": 1000.0,
-      "days_held": 11
+      "days_held": 12
     },
     {
       "symbol": "SPNT",
@@ -49,7 +49,7 @@
       "stop_price": 24.85713958681175,
       "target_price": 28.045720826376503,
       "allocated_capital": 1000.0,
-      "days_held": 8
+      "days_held": 9
     },
     {
       "symbol": "SNN",
@@ -58,7 +58,7 @@
       "stop_price": 28.851162290574464,
       "target_price": 31.78767541885107,
       "allocated_capital": 1000.0,
-      "days_held": 6
+      "days_held": 7
     },
     {
       "symbol": "TLK",
@@ -67,7 +67,7 @@
       "stop_price": 10.790606568607858,
       "target_price": 12.378786862784285,
       "allocated_capital": 1000.0,
-      "days_held": 1
+      "days_held": 2
     },
     {
       "symbol": "NTRA",
@@ -76,7 +76,7 @@
       "stop_price": 290.2565367466665,
       "target_price": 379.4569265066671,
       "allocated_capital": 1000.0,
-      "days_held": 0
+      "days_held": 1
     }
   ],
   "closed_trades": [
@@ -501,5 +501,5 @@
       "proceeds": 1015.1336633663366
     }
   ],
-  "last_run_date": "2026-12-01"
+  "last_run_date": "2026-12-02"
 }
