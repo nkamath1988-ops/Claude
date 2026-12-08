@@ -4,7 +4,7 @@
   "max_concurrent": 8,
   "max_holding_days": 20,
   "cost_rate": 0.00075,
-  "cash": 2614.571349850665,
+  "cash": 2741.153265878118,
   "open_positions": [
     {
       "symbol": "AES",
@@ -16,31 +16,13 @@
       "days_held": 16
     },
     {
-      "symbol": "GGG",
-      "entry_date": "2026-11-05",
-      "entry_price": 67.97,
-      "stop_price": 64.7748320532198,
-      "target_price": 74.36033589356042,
-      "allocated_capital": 1000.0,
-      "days_held": 19
-    },
-    {
-      "symbol": "CZR",
-      "entry_date": "2026-11-05",
-      "entry_price": 29.18,
-      "stop_price": 28.808600991771257,
-      "target_price": 29.922798016457484,
-      "allocated_capital": 1000.0,
-      "days_held": 19
-    },
-    {
       "symbol": "T",
       "entry_date": "2026-11-12",
       "entry_price": 22.18,
       "stop_price": 21.280865950156986,
       "target_price": 23.97826809968603,
       "allocated_capital": 1000.0,
-      "days_held": 14
+      "days_held": 15
     },
     {
       "symbol": "SPNT",
@@ -49,16 +31,7 @@
       "stop_price": 24.85713958681175,
       "target_price": 28.045720826376503,
       "allocated_capital": 1000.0,
-      "days_held": 11
-    },
-    {
-      "symbol": "SNN",
-      "entry_date": "2026-11-19",
-      "entry_price": 29.83,
-      "stop_price": 28.851162290574464,
-      "target_price": 31.78767541885107,
-      "allocated_capital": 1000.0,
-      "days_held": 9
+      "days_held": 12
     },
     {
       "symbol": "TLK",
@@ -67,7 +40,7 @@
       "stop_price": 10.790606568607858,
       "target_price": 12.378786862784285,
       "allocated_capital": 1000.0,
-      "days_held": 4
+      "days_held": 5
     },
     {
       "symbol": "NTRA",
@@ -76,7 +49,34 @@
       "stop_price": 290.2565367466665,
       "target_price": 379.4569265066671,
       "allocated_capital": 1000.0,
-      "days_held": 3
+      "days_held": 4
+    },
+    {
+      "symbol": "HBM",
+      "entry_date": "2026-12-07",
+      "entry_price": 19.36,
+      "stop_price": 17.62799337972223,
+      "target_price": 22.824013240555537,
+      "allocated_capital": 1000.0,
+      "days_held": 0
+    },
+    {
+      "symbol": "ASML",
+      "entry_date": "2026-12-07",
+      "entry_price": 1333.57,
+      "stop_price": 1238.677253759149,
+      "target_price": 1523.3554924817022,
+      "allocated_capital": 1000.0,
+      "days_held": 0
+    },
+    {
+      "symbol": "IRM",
+      "entry_date": "2026-12-07",
+      "entry_price": 105.11,
+      "stop_price": 99.7002891078517,
+      "target_price": 115.9294217842966,
+      "allocated_capital": 1000.0,
+      "days_held": 0
     }
   ],
   "closed_trades": [
@@ -499,7 +499,49 @@
       "exit_reason": "max_holding_days",
       "pnl_pct": 0.015133663366336649,
       "proceeds": 1015.1336633663366
+    },
+    {
+      "symbol": "GGG",
+      "entry_date": "2026-11-05",
+      "entry_price": 67.97,
+      "stop_price": 64.7748320532198,
+      "target_price": 74.36033589356042,
+      "allocated_capital": 1000.0,
+      "days_held": 20,
+      "exit_date": "2026-12-07",
+      "exit_price": 71.79,
+      "exit_reason": "max_holding_days",
+      "pnl_pct": 0.054701265264087306,
+      "proceeds": 1054.7012652640872
+    },
+    {
+      "symbol": "CZR",
+      "entry_date": "2026-11-05",
+      "entry_price": 29.18,
+      "stop_price": 28.808600991771257,
+      "target_price": 29.922798016457484,
+      "allocated_capital": 1000.0,
+      "days_held": 20,
+      "exit_date": "2026-12-07",
+      "exit_price": 29.45,
+      "exit_reason": "max_holding_days",
+      "pnl_pct": 0.007752912954078152,
+      "proceeds": 1007.752912954078
+    },
+    {
+      "symbol": "SNN",
+      "entry_date": "2026-11-19",
+      "entry_price": 29.83,
+      "stop_price": 28.851162290574464,
+      "target_price": 31.78767541885107,
+      "allocated_capital": 1000.0,
+      "days_held": 10,
+      "exit_date": "2026-12-07",
+      "exit_price": 31.78767541885107,
+      "exit_reason": "take_profit",
+      "pnl_pct": 0.06412773780928843,
+      "proceeds": 1064.1277378092884
     }
   ],
-  "last_run_date": "2026-12-04"
+  "last_run_date": "2026-12-07"
 }
