@@ -9,8 +9,8 @@
     "fast": 10,
     "slow": 100
   },
-  "last_close": 1462.48,
-  "last_date": "2026-12-12",
+  "last_close": 1487.79,
+  "last_date": "2026-12-13",
   "equity": 8395.724888705725,
   "trade_log": [
     {
@@ -818,6 +818,16 @@
     {
       "date": "2026-12-12",
       "close": 1462.48,
+      "position": 0,
+      "params": {
+        "fast": 10,
+        "slow": 100
+      },
+      "equity": 8395.724888705725
+    },
+    {
+      "date": "2026-12-13",
+      "close": 1487.79,
       "position": 0,
       "params": {
         "fast": 10,
