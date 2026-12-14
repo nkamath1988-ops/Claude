@@ -17,6 +17,24 @@
       "role": "target",
       "spx_level": 7789.15,
       "threshold": "776.28"
+    },
+    {
+      "active": true,
+      "alert_id": "4893dd2d-38a2-4617-b588-0b1b1fa3f49e",
+      "condition_type": "price_above",
+      "key": "gap15:2026-12-14T16:30:00Z",
+      "role": "stop",
+      "spx_level": 7097.69,
+      "threshold": "708.77"
+    },
+    {
+      "active": true,
+      "alert_id": "5d29ead0-f40c-48d7-91c9-2cd5ed136439",
+      "condition_type": "price_below",
+      "key": "gap15:2026-12-14T16:30:00Z",
+      "role": "target",
+      "spx_level": 7029.13,
+      "threshold": "701.93"
     }
   ]
 }
