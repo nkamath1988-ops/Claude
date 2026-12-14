@@ -22,7 +22,7 @@
       "stop_price": 21.280865950156986,
       "target_price": 23.97826809968603,
       "allocated_capital": 1000.0,
-      "days_held": 18
+      "days_held": 19
     },
     {
       "symbol": "SPNT",
@@ -31,7 +31,7 @@
       "stop_price": 24.85713958681175,
       "target_price": 28.045720826376503,
       "allocated_capital": 1000.0,
-      "days_held": 15
+      "days_held": 16
     },
     {
       "symbol": "TLK",
@@ -40,7 +40,7 @@
       "stop_price": 10.790606568607858,
       "target_price": 12.378786862784285,
       "allocated_capital": 1000.0,
-      "days_held": 8
+      "days_held": 9
     },
     {
       "symbol": "HBM",
@@ -49,7 +49,7 @@
       "stop_price": 17.62799337972223,
       "target_price": 22.824013240555537,
       "allocated_capital": 1000.0,
-      "days_held": 3
+      "days_held": 4
     },
     {
       "symbol": "ASML",
@@ -58,7 +58,7 @@
       "stop_price": 1238.677253759149,
       "target_price": 1523.3554924817022,
       "allocated_capital": 1000.0,
-      "days_held": 3
+      "days_held": 4
     },
     {
       "symbol": "IRM",
@@ -67,7 +67,7 @@
       "stop_price": 99.7002891078517,
       "target_price": 115.9294217842966,
       "allocated_capital": 1000.0,
-      "days_held": 3
+      "days_held": 4
     },
     {
       "symbol": "RSI",
@@ -76,7 +76,7 @@
       "stop_price": 11.60735859982121,
       "target_price": 15.155282800357579,
       "allocated_capital": 1000.0,
-      "days_held": 0
+      "days_held": 1
     }
   ],
   "closed_trades": [
@@ -557,5 +557,5 @@
       "proceeds": 905.5800235840696
     }
   ],
-  "last_run_date": "2026-12-10"
+  "last_run_date": "2026-12-11"
 }
