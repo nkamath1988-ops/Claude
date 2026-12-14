@@ -1,56 +1,24 @@
 {
   "bar_minutes": 5,
-  "last_bar_ts": "2026-12-14T16:55:00Z",
+  "last_bar_ts": "2026-12-14T17:55:00Z",
   "notify": [
     "gap15"
   ],
   "open": {
-    "gap15": {
-      "entry": 7071.76,
-      "entry_time": "2026-12-14T16:35:00Z",
-      "exit": null,
-      "exit_reason": null,
-      "exit_time": null,
-      "gap": 19.52,
-      "pts": null,
-      "r": null,
-      "risk": 25.93,
-      "side": "short",
-      "signal_time": "2026-12-14T16:30:00Z",
-      "status": "open",
-      "stop": 7097.69,
-      "swept": 7112.31,
-      "target": 7029.13,
-      "variant": "gap15"
-    },
-    "spec9": {
-      "entry": 7071.76,
-      "entry_time": "2026-12-14T16:35:00Z",
-      "exit": null,
-      "exit_reason": null,
-      "exit_time": null,
-      "gap": 19.52,
-      "pts": null,
-      "r": null,
-      "risk": 25.93,
-      "side": "short",
-      "signal_time": "2026-12-14T16:30:00Z",
-      "status": "open",
-      "stop": 7097.69,
-      "swept": 7112.31,
-      "target": 7029.13,
-      "variant": "spec9"
-    }
+    "gap15": null,
+    "spec9": null
   },
   "reported": [
     "exit:gap15:2026-10-15T14:45:00Z",
     "exit:gap15:2026-11-19T16:40:00Z",
+    "exit:gap15:2026-12-14T16:35:00Z",
     "exit:spec9:2026-10-15T14:45:00Z",
     "exit:spec9:2026-10-23T14:50:00Z",
     "exit:spec9:2026-11-06T18:35:00Z",
     "exit:spec9:2026-11-12T16:35:00Z",
     "exit:spec9:2026-11-19T16:40:00Z",
     "exit:spec9:2026-11-30T19:00:00Z",
+    "exit:spec9:2026-12-14T16:35:00Z",
     "sig:gap15:2026-10-15T14:40:00Z",
     "sig:gap15:2026-11-19T16:35:00Z",
     "sig:gap15:2026-12-14T16:30:00Z",
@@ -62,7 +30,7 @@
     "sig:spec9:2026-11-30T18:55:00Z",
     "sig:spec9:2026-12-14T16:30:00Z"
   ],
-  "runs": 59,
+  "runs": 60,
   "start_ts": "2026-09-29T23:42:20Z",
   "trades": {
     "gap15": [
@@ -100,6 +68,24 @@
         "stop": 7305.28,
         "swept": 7285.76,
         "target": 7415.64,
+        "variant": "gap15"
+      },
+      {
+        "entry": 7071.76,
+        "entry_time": "2026-12-14T16:35:00Z",
+        "exit": 7029.13,
+        "exit_reason": "target",
+        "exit_time": "2026-12-14T17:15:00Z",
+        "gap": 19.52,
+        "pts": 42.13,
+        "r": 1.625,
+        "risk": 25.93,
+        "side": "short",
+        "signal_time": "2026-12-14T16:30:00Z",
+        "status": "closed",
+        "stop": 7097.69,
+        "swept": 7112.31,
+        "target": 7029.13,
         "variant": "gap15"
       }
     ],
@@ -210,6 +196,24 @@
         "stop": 7358.8,
         "swept": 7350.29,
         "target": 7304.94,
+        "variant": "spec9"
+      },
+      {
+        "entry": 7071.76,
+        "entry_time": "2026-12-14T16:35:00Z",
+        "exit": 7029.13,
+        "exit_reason": "target",
+        "exit_time": "2026-12-14T17:15:00Z",
+        "gap": 19.52,
+        "pts": 42.13,
+        "r": 1.625,
+        "risk": 25.93,
+        "side": "short",
+        "signal_time": "2026-12-14T16:30:00Z",
+        "status": "closed",
+        "stop": 7097.69,
+        "swept": 7112.31,
+        "target": 7029.13,
         "variant": "spec9"
       }
     ]
