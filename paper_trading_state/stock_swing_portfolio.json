@@ -4,7 +4,7 @@
   "max_concurrent": 8,
   "max_holding_days": 20,
   "cost_rate": 0.00075,
-  "cash": 2661.9149846831074,
+  "cash": 2528.4464156337826,
   "open_positions": [
     {
       "symbol": "AES",
@@ -16,31 +16,13 @@
       "days_held": 16
     },
     {
-      "symbol": "SPNT",
-      "entry_date": "2026-11-17",
-      "entry_price": 25.92,
-      "stop_price": 24.85713958681175,
-      "target_price": 28.045720826376503,
-      "allocated_capital": 1000.0,
-      "days_held": 17
-    },
-    {
       "symbol": "TLK",
       "entry_date": "2026-11-27",
       "entry_price": 11.32,
       "stop_price": 10.790606568607858,
       "target_price": 12.378786862784285,
       "allocated_capital": 1000.0,
-      "days_held": 10
-    },
-    {
-      "symbol": "HBM",
-      "entry_date": "2026-12-07",
-      "entry_price": 19.36,
-      "stop_price": 17.62799337972223,
-      "target_price": 22.824013240555537,
-      "allocated_capital": 1000.0,
-      "days_held": 5
+      "days_held": 11
     },
     {
       "symbol": "ASML",
@@ -49,7 +31,7 @@
       "stop_price": 1238.677253759149,
       "target_price": 1523.3554924817022,
       "allocated_capital": 1000.0,
-      "days_held": 5
+      "days_held": 6
     },
     {
       "symbol": "IRM",
@@ -58,7 +40,7 @@
       "stop_price": 99.7002891078517,
       "target_price": 115.9294217842966,
       "allocated_capital": 1000.0,
-      "days_held": 5
+      "days_held": 6
     },
     {
       "symbol": "RSI",
@@ -67,7 +49,7 @@
       "stop_price": 11.60735859982121,
       "target_price": 15.155282800357579,
       "allocated_capital": 1000.0,
-      "days_held": 2
+      "days_held": 3
     },
     {
       "symbol": "SMTC",
@@ -75,6 +57,24 @@
       "entry_price": 107.04,
       "stop_price": 92.1647139550884,
       "target_price": 136.79057208982323,
+      "allocated_capital": 1000.0,
+      "days_held": 1
+    },
+    {
+      "symbol": "AUPH",
+      "entry_date": "2026-12-15",
+      "entry_price": 14.9,
+      "stop_price": 14.240514492866286,
+      "target_price": 16.21897101426743,
+      "allocated_capital": 1000.0,
+      "days_held": 0
+    },
+    {
+      "symbol": "GPRE",
+      "entry_date": "2026-12-15",
+      "entry_price": 12.34,
+      "stop_price": 11.463502161963142,
+      "target_price": 14.092995676073716,
       "allocated_capital": 1000.0,
       "days_held": 0
     }
@@ -569,7 +569,35 @@
       "exit_reason": "max_holding_days",
       "pnl_pct": 0.01518169522091989,
       "proceeds": 1015.1816952209198
+    },
+    {
+      "symbol": "SPNT",
+      "entry_date": "2026-11-17",
+      "entry_price": 25.92,
+      "stop_price": 24.85713958681175,
+      "target_price": 28.045720826376503,
+      "allocated_capital": 1000.0,
+      "days_held": 18,
+      "exit_date": "2026-12-15",
+      "exit_price": 24.85713958681175,
+      "exit_reason": "stop_loss",
+      "pnl_pct": -0.04250541717547257,
+      "proceeds": 957.4945828245274
+    },
+    {
+      "symbol": "HBM",
+      "entry_date": "2026-12-07",
+      "entry_price": 19.36,
+      "stop_price": 17.62799337972223,
+      "target_price": 22.824013240555537,
+      "allocated_capital": 1000.0,
+      "days_held": 6,
+      "exit_date": "2026-12-15",
+      "exit_price": 17.62799337972223,
+      "exit_reason": "stop_loss",
+      "pnl_pct": -0.09096315187385168,
+      "proceeds": 909.0368481261484
     }
   ],
-  "last_run_date": "2026-12-14"
+  "last_run_date": "2026-12-15"
 }
