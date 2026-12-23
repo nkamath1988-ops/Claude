@@ -22,7 +22,7 @@
       "stop_price": 10.790606568607858,
       "target_price": 12.378786862784285,
       "allocated_capital": 1000.0,
-      "days_held": 15
+      "days_held": 16
     },
     {
       "symbol": "ASML",
@@ -31,7 +31,7 @@
       "stop_price": 1238.677253759149,
       "target_price": 1523.3554924817022,
       "allocated_capital": 1000.0,
-      "days_held": 10
+      "days_held": 11
     },
     {
       "symbol": "IRM",
@@ -40,7 +40,7 @@
       "stop_price": 99.7002891078517,
       "target_price": 115.9294217842966,
       "allocated_capital": 1000.0,
-      "days_held": 10
+      "days_held": 11
     },
     {
       "symbol": "RSI",
@@ -49,7 +49,7 @@
       "stop_price": 11.60735859982121,
       "target_price": 15.155282800357579,
       "allocated_capital": 1000.0,
-      "days_held": 7
+      "days_held": 8
     },
     {
       "symbol": "SMTC",
@@ -58,7 +58,7 @@
       "stop_price": 92.1647139550884,
       "target_price": 136.79057208982323,
       "allocated_capital": 1000.0,
-      "days_held": 5
+      "days_held": 6
     },
     {
       "symbol": "AUPH",
@@ -67,7 +67,7 @@
       "stop_price": 14.240514492866286,
       "target_price": 16.21897101426743,
       "allocated_capital": 1000.0,
-      "days_held": 4
+      "days_held": 5
     },
     {
       "symbol": "GPRE",
@@ -76,7 +76,7 @@
       "stop_price": 11.463502161963142,
       "target_price": 14.092995676073716,
       "allocated_capital": 1000.0,
-      "days_held": 4
+      "days_held": 5
     }
   ],
   "closed_trades": [
@@ -599,5 +599,5 @@
       "proceeds": 909.0368481261484
     }
   ],
-  "last_run_date": "2026-12-21"
+  "last_run_date": "2026-12-22"
 }
