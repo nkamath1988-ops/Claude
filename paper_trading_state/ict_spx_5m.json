@@ -1,6 +1,6 @@
 {
   "bar_minutes": 5,
-  "last_bar_ts": "2026-12-22T20:55:00Z",
+  "last_bar_ts": "2026-12-23T20:55:00Z",
   "notify": [
     "gap15"
   ],
@@ -32,7 +32,7 @@
     "sig:spec9:2026-12-14T16:30:00Z",
     "sig:spec9:2026-12-16T15:05:00Z"
   ],
-  "runs": 67,
+  "runs": 68,
   "start_ts": "2026-09-29T23:42:20Z",
   "trades": {
     "gap15": [
